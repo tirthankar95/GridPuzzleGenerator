@@ -1,0 +1,2771 @@
+,question,answer
+0,"At the local farmers market, four different fruits are displayed with their corresponding price tags and color labels. Each fruit has a unique combination of price, fruit type, and color association.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The item priced at $5.00 is associated with either the Orange fruit or the Purple color.
+2. The item priced at $4.25 is associated with either the Grape fruit or the Red color.
+3. The item priced at $3.75 is associated with either the Banana fruit or the Yellow color.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Banana | Yellow
+$5.00 | Orange | Purple
+$2.50 | Apple | Orange
+$4.25 | Grape | Red
+"
+1,"At the local farmers market, four different fruits are displayed in separate colored bins. Each fruit has a different price tag. Using the given clues, determine which fruit belongs to which color bin and what price it costs.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit in the yellow bin is not the grape. 2. The banana is not in the red bin. 3. The apple is either $3.75 or red. 4. The $5.00 fruit is in the yellow bin. 5. The $2.50 fruit is in the orange bin.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Grape | Red
+$5.00 | Banana | Yellow
+$3.75 | Apple | Purple
+$2.50 | Orange | Orange
+"
+2,"At the farmers market, four different fruits are displayed in separate bins, each with distinct colors and prices. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Orange', 'Pear']
+
+
+Clues:
+1. The item priced at $2.50, the green item, and the orange fruit are all related (same item). 2. The $5.00 item is either the orange fruit or the banana. 3. The $4.25 item is either yellow in color or is the pear. 4. The item priced at $3.75 and the orange fruit are related (same item). 5. The orange fruit and the pear are related (same item).
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Yellow | Apple
+$2.50 | Green | Orange
+$3.75 | Orange | Pear
+$5.00 | Red | Banana
+"
+3,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a distinct color associated with it. Using the given clues, determine which friend bought which fruit, at what price, and what color each fruit was.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $5.00 fruit, Banana, and Yellow are all related to the same person.
+2. The $4.25 fruit is either Apple or Orange.
+3. The $3.75 fruit is either Grape or Red.
+4. The $2.50 fruit and Apple are related to the same person.
+5. Apple and Red are related to the same person.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Apple | Red
+$4.25 | Orange | Orange
+$5.00 | Banana | Yellow
+$3.75 | Grape | Purple
+"
+4,"At the local farmer's market, four different fruits were displayed with their corresponding price tags and natural colors. Each fruit has a unique price and color associated with it.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The Red Apple costs $5.00. 2. The $4.25 item is either the Banana or the Yellow fruit. 3. The $3.75 item is either the Grape or the Purple fruit. 4. The Grape is Yellow. 5. The $2.50 fruit is the Grape.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Apple | Red
+$3.75 | Orange | Purple
+$2.50 | Grape | Yellow
+$4.25 | Banana | Orange
+"
+5,"At the local farmers market, four different fruits are displayed in separate stalls. Each fruit has a unique price and color. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$1.50', '$2.75', '$3.25', '$4.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Orange', 'Pear']
+
+
+Clues:
+1. The pear is green and costs $2.75. 2. The red fruit costs $3.25 and is an orange. 3. The apple is orange in color and costs $1.50.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$1.50 | Orange | Apple
+$2.75 | Green | Pear
+$3.25 | Red | Orange
+$4.00 | Yellow | Banana
+"
+6,"At the farmers market, four different fruits are displayed with different price tags and colored backgrounds. Each fruit has a unique combination of price, color, and type. Can you determine which fruit corresponds to which price and color?
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The $2.50 fruit is red and the banana is red. 2. The $5.00 fruit is yellow and the orange fruit is yellow. 3. The $3.75 fruit is either an orange or an apple. 4. The $4.25 fruit and the orange fruit are related.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Yellow | Orange
+$3.75 | Green | Apple
+$4.25 | Orange | Kiwi
+$2.50 | Red | Banana
+"
+7,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$1.50', '$2.75', '$3.25', '$4.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Orange']
+
+
+Clues:
+1. The $4.00 fruit is yellow and it's an apple. 2. The $3.25 fruit is orange colored and it's a lemon. 3. The $1.50 fruit is red and it's an orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.00 | Yellow | Apple
+$2.75 | Green | Banana
+$1.50 | Red | Orange
+$3.25 | Orange | Lemon
+"
+8,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$1.50', '$2.75', '$3.25', '$4.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Orange', 'Pear']
+
+
+Clues:
+The pear is not red.
+The orange fruit is not the same as the color of the banana.
+Green is either $2.75 or belongs to the banana.
+$1.50 corresponds to the pear.
+$3.25 corresponds to the apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.00 | Red | Banana
+$1.50 | Orange | Pear
+$2.75 | Green | Orange
+$3.25 | Yellow | Apple
+"
+9,"At the local farmers market, four different fruits are displayed with their corresponding price tags and natural colors. Each fruit has a unique combination of fruit type, price, and color. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The purple fruit is a grape. 2. The banana is yellow. 3. The apple is either $5.00 or yellow. 4. The $4.25 fruit is purple. 5. The $2.50 fruit is orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Grape | Yellow
+$4.25 | Banana | Purple
+$5.00 | Apple | Red
+$2.50 | Orange | Orange
+"
+10,"At the farmers market, four different fruits are displayed in a grid with their prices and colors. Each fruit has a unique price and color combination.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Purple']
+Fruit: ['Apple', 'Grape', 'Banana', 'Plum']
+
+
+Clues:
+1. The plum is purple and costs $5.00. 2. The fruit that costs $3.75 is either green or a banana. 3. The fruit that costs $4.25 is either yellow or an apple. 4. The fruit that costs $2.50 is green. 5. The green fruit is an apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Red | Banana
+$2.50 | Green | Apple
+$5.00 | Purple | Plum
+$4.25 | Yellow | Grape
+"
+11,"At the local farmer's market, four different fruits were displayed with their corresponding price tags and color labels. Each fruit had a unique combination of price and color. Can you determine which fruit corresponds to which price and color based on the given clues?
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $3.75 is either the Apple or the Orange fruit, and its color is Orange. 2. The fruit priced at $2.50 is either the Banana or the Purple colored fruit. 3. The fruit priced at $4.25 is either the Orange fruit or the Red colored fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Orange | Red
+$3.75 | Apple | Orange
+$2.50 | Banana | Purple
+$5.00 | Grape | Yellow
+"
+12,"At the local farmers market, four different fruits are displayed with varying prices and colors. Each fruit has a unique combination of price and color. Can you determine which fruit corresponds to which price and color?
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The fruit priced at $5.00 is related to Red and Orange. 2. The fruit priced at $2.50 is related to Yellow and Banana. 3. The fruit priced at $4.25 is either Green or Apple. 4. The fruit priced at $3.75 is related to Apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Red | Orange
+$2.50 | Yellow | Banana
+$3.75 | Orange | Apple
+$4.25 | Green | Kiwi
+"
+13,"At the local farmers market, four different fruits are sold at different prices. Each fruit has a distinct color. Using the given clues, determine the price, fruit, and color combination for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $8.00 fruit is a Grape and is Purple. 2. The $6.25 fruit is either an Orange or Orange-colored. 3. The $4.75 fruit is either an Apple or Yellow-colored. 4. The $2.50 fruit and the Orange fruit are related. 5. The Orange fruit and Yellow-colored fruit are related.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.75 | Apple | Red
+$6.25 | Banana | Orange
+$8.00 | Grape | Purple
+$2.50 | Orange | Yellow
+"
+14,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a different color associated with it. Using the clues below, determine which fruit each friend bought, its price, and its color.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $8.00 fruit is either the Apple or the Orange fruit, and its color is Orange. 2. The $2.50 fruit is either the Banana or the Yellow fruit, and its color is Yellow. 3. The $4.75 fruit is either the Orange fruit or the Purple fruit. 4. The $6.25 fruit is the Purple fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.75 | Orange | Red
+$6.25 | Grape | Purple
+$2.50 | Banana | Yellow
+$8.00 | Apple | Orange
+"
+15,"At the local farmers market, four vendors are selling different fruits at different prices. Each fruit has a distinct color and price point. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+The yellow fruit is not an apple.
+The banana is not orange in color.
+The grape is either $8.00 or orange in color, but not both.
+The $2.50 fruit is yellow.
+The red fruit costs $4.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$6.25 | Apple | Orange
+$2.50 | Banana | Yellow
+$8.00 | Grape | Purple
+$4.75 | Orange | Red
+"
+16,"At the local farmer's market, four different fruits are displayed with varying prices and colors. Each fruit has a unique combination of price and color attributes.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Purple']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Grape']
+
+
+Clues:
+1. The banana is red and costs $4.25. 2. The apple is purple and costs $3.75. 3. The fruit that costs $2.50 is either yellow or a grape. 4. The grape costs $5.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Green | Grape
+$2.50 | Yellow | Lemon
+$3.75 | Purple | Apple
+$4.25 | Red | Banana
+"
+17,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price point.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $5.00 fruit is either the Apple or the Purple fruit. 2. The $2.50 fruit is either the Grape or the Yellow fruit. 3. The $3.75 fruit is either the Banana or the Red fruit. 4. The $4.25 fruit and the Grape have the same color. 5. The Grape is Red.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Banana | Orange
+$2.50 | Orange | Yellow
+$5.00 | Apple | Purple
+$4.25 | Grape | Red
+"
+18,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$1.50', '$2.75', '$3.25', '$4.50']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Orange', 'Pear']
+
+
+Clues:
+1. The orange fruit costs $1.50 and is orange in color. 2. The $3.25 fruit is either red or an apple. 3. The $4.50 fruit is either red or a pear. 4. The $2.75 fruit is red. 5. The red fruit costs $2.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.25 | Yellow | Apple
+$2.75 | Red | Banana
+$4.50 | Green | Pear
+$1.50 | Orange | Orange
+"
+19,"At the local farmer's market, four different fruits are displayed in separate baskets. Each fruit has a different price and color. Using the clues below, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The Apple that costs $4.25 is Green. 2. The Orange that costs $3.75 is Orange in color. 3. The fruit that costs $5.00 is either Yellow or a Banana. 4. The fruit that costs $2.50 is Yellow.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Orange | Orange
+$5.00 | Red | Banana
+$4.25 | Green | Apple
+$2.50 | Yellow | Kiwi
+"
+20,"At the farmers market, four different fruits are displayed with different price tags and colored backgrounds. Each fruit has a unique combination of price and color.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$1.50', '$2.75', '$3.25', '$4.00']
+Color: ['Red', 'Green', 'Yellow', 'Purple']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Grape']
+
+
+Clues:
+1. The Apple is Yellow and costs $4.00. 2. The $2.75 item is either Purple or the Banana. 3. The $3.25 item is either Purple or the Lemon. 4. The $1.50 item is Purple. 5. The Purple item costs $1.50.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.75 | Green | Banana
+$4.00 | Yellow | Apple
+$3.25 | Red | Lemon
+$1.50 | Purple | Grape
+"
+21,"At the local farmers market, four different fruits are displayed in separate colored bins. Each fruit has a different price tag. Use the clues to determine which fruit is in which colored bin and how much each costs.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The yellow fruit is not an apple. 2. The orange colored bin does not contain the red fruit. 3. The grape is either in the red bin or costs $4.25. 4. The $5.00 fruit is in the yellow bin. 5. The purple fruit costs $3.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Apple | Red
+$5.00 | Orange | Yellow
+$4.25 | Grape | Orange
+$3.75 | Banana | Purple
+"
+22,"At the local farmers market, four different fruits are displayed in separate baskets. Each fruit has its own distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $4.25 is either the Orange fruit or the Purple colored fruit. 2. The fruit priced at $3.75 is either the Banana or the Yellow colored fruit. 3. The fruit priced at $2.50 is either the Grape or the Red colored fruit. 4. The fruit priced at $5.00 is the Red colored fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Banana | Yellow
+$5.00 | Apple | Red
+$4.25 | Orange | Purple
+$2.50 | Grape | Orange
+"
+23,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a different color, and none of the friends paid the same amount. Can you determine which fruit each friend bought, its color, and how much they paid?
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $2.50 is either the Orange fruit or the Yellow fruit. 2. The Apple, which is Red, costs $4.25. 3. The fruit priced at $3.75 is either the Banana or the Red fruit. 4. The Banana is priced at $5.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Banana | Purple
+$2.50 | Orange | Yellow
+$4.25 | Apple | Orange
+$3.75 | Grape | Red
+"
+24,"At the local farmer's market, four vendors are selling different fruits at different prices. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The item priced at $4.25 is related to both Banana and Orange. 2. The item priced at $5.00 is related to both Grape and Purple. 3. The item priced at $2.50 is either Orange or Red. 4. The item priced at $3.75 is related to Orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Banana | Orange
+$5.00 | Grape | Purple
+$3.75 | Orange | Yellow
+$2.50 | Apple | Red
+"
+25,"At the local farmer's market, four different fruits are displayed in separate colored baskets, each with different price tags. The fruits available are Apple, Banana, Orange, and Grape. The baskets come in Red, Yellow, Orange, and Purple colors. Each fruit has a unique price: $2.50, $3.75, $4.25, or $5.00. Using the given clues, determine which fruit is in which colored basket and what price it has.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+The Red basket contains a fruit that costs $4.25
+The Purple basket contains the fruit priced at $2.50
+The Orange fruit is either priced at $3.75 or is in the Yellow basket
+The Banana is not in the Red basket
+The Grape is not in the Yellow basket
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Banana | Yellow
+$4.25 | Grape | Red
+$3.75 | Orange | Orange
+$2.50 | Apple | Purple
+"
+26,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the given clues, determine which fruit has which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $4.25 is either the Banana or the Orange fruit. 2. The fruit priced at $3.75 is either the Grape or the Yellow fruit. 3. The fruit priced at $2.50 is either the Orange fruit or the Purple fruit. 4. The Orange fruit and Yellow fruit are related (same fruit). 5. The fruit priced at $5.00 is the Orange fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Apple | Purple
+$5.00 | Orange | Yellow
+$3.75 | Grape | Red
+$4.25 | Banana | Orange
+"
+27,"At the local farmers market, four different fruits were on display with different price tags. Each fruit had a different color and price point.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The grape that costs $2.50 is yellow. 2. The fruit that costs $5.00 is either the apple or the purple fruit. 3. The fruit that costs $3.75 is either the apple or the red fruit. 4. The apple costs $4.25. 5. The fruit priced at $4.25 is the apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Banana | Purple
+$3.75 | Orange | Red
+$2.50 | Grape | Yellow
+$4.25 | Apple | Orange
+"
+28,"At the local farmers market, four different fruits are displayed in separate colored bins. Each fruit has a different price tag. Using the given clues, determine which fruit belongs to which color bin and what price it costs.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit in the purple bin is not the orange. 2. The apple is not in the red bin. 3. The banana is either $3.75 or in the red bin. 4. The $2.50 fruit is in the purple bin. 5. The orange fruit costs $5.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Orange | Red
+$2.50 | Apple | Purple
+$3.75 | Banana | Yellow
+$5.00 | Grape | Orange
+"
+29,"At the local farmers market, four different fruits are displayed with their corresponding price tags and color labels. Each fruit has a unique price and color associated with it. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $4.25 is either the Apple or the Orange fruit, and its color is Orange. 2. The fruit priced at $3.75 is either the Grape or the Yellow fruit, and its color is Yellow. 3. The fruit priced at $2.50 is either the Orange fruit or the Red fruit. 4. The fruit priced at $5.00 is the Orange fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Apple | Orange
+$2.50 | Banana | Red
+$3.75 | Grape | Yellow
+$5.00 | Orange | Purple
+"
+30,"At the local farmer's market, four friends each bought a different fruit at different prices. Each fruit had a distinct color associated with it. Using the clues below, determine which fruit each friend bought, its price, and its color.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The grape costs $8.00 and is yellow. 2. The $4.75 fruit is either an apple or an orange. 3. The $6.25 fruit is either an orange or an orange (meaning it must be an orange). 4. The banana and orange are related (they share the same color). 5. The banana and orange are related (they share the same color).
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$6.25 | Orange | Red
+$4.75 | Apple | Purple
+$2.50 | Banana | Orange
+$8.00 | Grape | Yellow
+"
+31,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the given clues, determine the price, fruit, and color combination for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The yellow apple costs $2.50. 2. The $4.25 fruit is either orange or red. 3. The $5.00 fruit is either orange or purple. 4. The orange fruit costs $3.75. 5. The $3.75 fruit is orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Apple | Yellow
+$5.00 | Grape | Purple
+$3.75 | Orange | Orange
+$4.25 | Banana | Red
+"
+32,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the given clues, determine the price, fruit, and color combination for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $4.25 fruit is either the Grape or the Orange fruit, and the Orange fruit is either $4.25 or has the orange color. 2. The $2.50 fruit is either the Apple or the Purple fruit. 3. The $5.00 fruit is either the Orange fruit or the Red fruit. 4. The $3.75 fruit and the Apple are related (one is the Apple and the other has the same color as the Apple). 5. The Apple and the Red fruit are related (the Apple is Red or has the same price as the Red fruit).
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Yellow
+$3.75 | Apple | Red
+$4.25 | Grape | Orange
+$2.50 | Banana | Purple
+"
+33,"At the local farmers market, four different fruits are displayed in separate colored bins, each with a different price tag. Using the given clues, determine which fruit belongs to which color bin and what price it costs.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red bin contains a fruit that costs $1.50 more than the grape. 2. The orange bin contains a fruit that costs $0.50 less than the fruit in the purple bin. 3. The banana is either in the purple bin or costs $5.00. 4. The fruit in the red bin costs $3.75. 5. The fruit in the yellow bin costs $4.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Grape | Purple
+$3.75 | Orange | Red
+$5.00 | Banana | Orange
+$4.25 | Apple | Yellow
+"
+34,"At the farmers market, four different fruits are displayed with different price tags and colored labels. Each fruit has a unique combination of price, color label, and fruit type. Using the given clues, determine the complete set of attributes for each fruit.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The fruit priced at $4.25 has an orange label and is an apple. 2. The red-labeled fruit costs $5.00 and is a banana. 3. The green-labeled fruit is priced at $2.50 and is an orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Red | Banana
+$2.50 | Green | Orange
+$4.25 | Orange | Apple
+$3.75 | Yellow | Kiwi
+"
+35,"At the farmers market, four different fruits are displayed in separate bins, each with a different price tag and color label. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Orange', 'Pear']
+
+
+Clues:
+1. The pear is priced at $2.50 and is orange in color. 2. The apple costs $3.75 and is yellow. 3. The fruit priced at $4.25 is either red or a banana. 4. The red fruit costs $5.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Green | Banana
+$5.00 | Red | Orange
+$2.50 | Orange | Pear
+$3.75 | Yellow | Apple
+"
+36,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to each color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Orange', 'Pear']
+
+
+Clues:
+1. The item priced at $2.50 is related to Green and Orange. 2. The item priced at $4.25 is related to Red and Banana. 3. The item priced at $5.00 is related to Yellow and Pear.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Green | Orange
+$5.00 | Yellow | Pear
+$4.25 | Red | Banana
+$3.75 | Orange | Apple
+"
+37,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Purple']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Grape']
+
+
+Clues:
+1. The $5.00 fruit is yellow and it's an apple. 2. The $4.25 fruit is either green or a grape. 3. The $3.75 fruit is either red or a banana. 4. The $2.50 fruit and the green fruit are related (same fruit). 5. The green fruit and the banana are related (same fruit).
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Green | Banana
+$4.25 | Purple | Grape
+$3.75 | Red | Lemon
+$5.00 | Yellow | Apple
+"
+38,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Mango']
+
+
+Clues:
+1. The mango costs $3.75 and is orange in color.
+2. The kiwi costs $4.25 and is red in color.
+3. The apple costs $2.50 and is yellow in color.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Green | Banana
+$4.25 | Red | Kiwi
+$3.75 | Orange | Mango
+$2.50 | Yellow | Apple
+"
+39,"At the local farmers market, four different fruits are displayed with varying prices and colors. Using the given clues, determine the price, fruit type, and color combination for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $3.75 is an Orange and is Orange in color. 2. The fruit priced at $5.00 is a Banana and is Yellow in color. 3. The fruit priced at $4.25 is either a Grape or is Red in color. 4. The fruit priced at $2.50 is a Grape.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Banana | Yellow
+$3.75 | Orange | Orange
+$2.50 | Grape | Purple
+$4.25 | Apple | Red
+"
+40,"At the local farmers market, four different fruits were sold at different prices. Each fruit had a different color and price tag. Can you determine which fruit corresponds to which color and price?
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The apple was yellow and cost $6.25. 2. The grape was red and cost $8.00. 3. The banana was purple and cost $2.50. 4. The orange fruit cost $4.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.75 | Orange | Orange
+$8.00 | Grape | Red
+$6.25 | Apple | Yellow
+$2.50 | Banana | Purple
+"
+41,"At the local farmers market, four different fruits are displayed with their prices and colorful signs. Each fruit has a unique price point and is associated with a specific color that matches or represents the fruit. Using the given clues, determine the price, fruit, and color combinations for each item at the market.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The banana is red and costs $4.75. 2. The grape is orange and costs $6.25. 3. The orange fruit is yellow and costs $2.50. 4. The remaining fruit is purple and costs $8.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Orange | Yellow
+$4.75 | Banana | Red
+$6.25 | Grape | Orange
+$8.00 | Apple | Purple
+"
+42,"At the local farmer's market, four different fruits are displayed with varying prices and colors. Each fruit has a unique combination of price and color attributes that need to be determined through logical deduction.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $5.00 is related to both Grape and Orange. 2. The fruit priced at $4.25 is related to both Orange and Purple. 3. The fruit priced at $2.50 is either Apple or Red. 4. The fruit priced at $3.75 is related to Apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Orange | Purple
+$2.50 | Banana | Red
+$5.00 | Grape | Orange
+$3.75 | Apple | Yellow
+"
+43,"At the local farmers market, four different fruits are displayed with varying prices and colors. Each fruit has a unique combination of price and color attributes that need to be determined.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Purple']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Grape']
+
+
+Clues:
+1. The item priced at $2.50 is red and is related to banana. 2. The item priced at $3.75 is either yellow or lemon. 3. The item priced at $5.00 is either purple or apple. 4. The item priced at $4.25 is related to yellow. 5. The yellow item is related to apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Green | Lemon
+$2.50 | Red | Banana
+$5.00 | Purple | Grape
+$4.25 | Yellow | Apple
+"
+44,"At the local farmers market, four different fruits are displayed in four different colored containers. Each fruit has a different price tag. Use the clues to determine which fruit is in which container and how much each costs.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red container holds a fruit that costs $2.50 less than the grape. 2. The apple is in a container that is a different color than the purple container. 3. The banana is either in the $4.75 container or the purple container. 4. The $8.00 container is red. 5. The orange fruit is in the $2.50 container.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$6.25 | Grape | Purple
+$8.00 | Apple | Red
+$4.75 | Banana | Yellow
+$2.50 | Orange | Orange
+"
+45,"At the local farmers market, four different fruits were on display with their price tags covered by leaves. Each fruit had a different color and price. Using the clues below, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.99']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Mango']
+
+
+Clues:
+1. The mango is green and costs $6.25. 2. The banana is orange and costs $2.50. 3. The $8.99 fruit is either red or a kiwi. 4. The red fruit costs $4.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$6.25 | Green | Mango
+$2.50 | Orange | Banana
+$8.99 | Yellow | Kiwi
+$4.75 | Red | Apple
+"
+46,"At the local farmers market, four vendors are selling different fruits at different prices. Each fruit has a distinct color and price point. Using the clues below, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The Orange fruit is priced differently than the Apple. 2. The Orange-colored item is a different fruit than the Yellow fruit. 3. The Grape is either $5.00 or Yellow in color. 4. The $3.75 item is related to the Orange fruit. 5. The $2.50 item is related to the Purple color.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Apple | Yellow
+$3.75 | Orange | Orange
+$5.00 | Grape | Red
+$2.50 | Banana | Purple
+"
+47,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The fruit priced at $2.50 is green and is not the orange fruit. 2. The yellow fruit is priced at $3.75 and is the banana. 3. The fruit priced at $5.00 is either the orange fruit or the apple. 4. The apple is priced at $4.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Kiwi
+$2.50 | Green | Orange
+$3.75 | Yellow | Banana
+$4.25 | Red | Apple
+"
+48,"At the local farmers market, four different fruits are displayed with different price tags and colored backgrounds. Each fruit has a unique combination of price and color. Using the given clues, determine the price and color associated with each fruit.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $3.75 is the Orange fruit and it has an Orange color background.
+2. The fruit priced at $5.00 is the Apple fruit and it has a Purple color background.
+3. The fruit priced at $2.50 is either the Banana fruit or has a Red color background.
+4. The fruit priced at $4.25 is related to the Banana fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Grape | Red
+$5.00 | Apple | Purple
+$4.25 | Banana | Yellow
+$3.75 | Orange | Orange
+"
+49,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a distinct color associated with it. Using the clues below, determine which friend bought which fruit, at what price, and what color was associated with each fruit.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The orange fruit that costs $3.75 is related to the color orange. 2. The fruit that costs $4.25 is either the apple or the purple fruit. 3. The fruit that costs $5.00 is either the banana or the yellow fruit. 4. The banana and the purple fruit are related. 5. The fruit that costs $2.50 is related to the banana.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Orange | Orange
+$2.50 | Banana | Purple
+$4.25 | Apple | Red
+$5.00 | Grape | Yellow
+"
+50,"At a car dealership, four different cars were sold at different prices. Each car had a unique combination of brand and color. Using the given clues, determine the price, brand, and color of each car.
+Categories:
+['Price', 'Car Brand', 'Color']
+
+Price: ['$25000', '$32000', '$38000', '$45000']
+Car Brand: ['Toyota', 'Honda', 'Ford', 'BMW']
+Color: ['Red', 'Blue', 'Black', 'White']
+
+
+Clues:
+1. The red Toyota was sold for $45000. 2. The black BMW was sold for $32000. 3. The white Ford was sold for $25000.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$38000 | Honda | Blue
+$25000 | Ford | White
+$32000 | BMW | Black
+$45000 | Toyota | Red
+"
+51,"At the local farmer's market, four different fruits are displayed in four different colored containers, each with a different price tag. Using the given clues, determine which fruit is in which colored container and what price it has.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red container holds a fruit that costs $2.50 more than the banana. 2. The apple is in a container that is a different color than the yellow container holding another fruit. 3. The grape is either in the purple container or costs $5.00. 4. The fruit in the red container costs $2.50. 5. The fruit in the purple container costs $4.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Banana | Yellow
+$2.50 | Apple | Red
+$5.00 | Grape | Orange
+$4.25 | Orange | Purple
+"
+52,"At the local farmers market, four different fruits are displayed in separate colored baskets. Each fruit has a different price tag. Using the given clues, determine which fruit belongs to which color basket and what price it costs.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red basket contains a fruit that is related to banana. 2. The grape is in the purple basket. 3. The apple is either priced at $5.00 or in the purple basket. 4. The $2.50 fruit is in the red basket. 5. The yellow basket contains the $4.25 fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Banana | Purple
+$2.50 | Grape | Red
+$5.00 | Apple | Orange
+$4.25 | Orange | Yellow
+"
+53,"At the local farmer's market, four different fruits are sold at different prices. Each fruit has a distinct color and price point. Using the given clues, determine the price, fruit, and color combinations.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+The fruit priced at $3.75 is related to Banana and Purple
+The fruit priced at $5.00 is either Grape or Orange
+The fruit priced at $4.25 is either Grape or Red
+The fruit priced at $2.50 is related to Grape
+The fruit priced at $2.50 is related to Grape
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Grape | Yellow
+$5.00 | Apple | Orange
+$3.75 | Banana | Purple
+$4.25 | Orange | Red
+"
+54,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+The fruit priced at $2.50 is related to Orange and Yellow
+The fruit priced at $4.25 is either Banana or Red
+The fruit priced at $5.00 is either Banana or Purple
+The fruit priced at $3.75 is related to Banana
+The fruit priced at $3.75 is related to Banana
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Grape | Purple
+$3.75 | Banana | Orange
+$4.25 | Apple | Red
+$2.50 | Orange | Yellow
+"
+55,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color. Using the given clues, determine the price, fruit, and color combination for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The item priced at $3.75 is related to Apple and Purple. 2. The item priced at $4.25 is either Grape or Yellow. 3. The item priced at $5.00 is either Grape or Orange. 4. The item priced at $2.50 is related to Grape. 5. The item priced at $2.50 is related to Grape.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Apple | Purple
+$4.25 | Orange | Yellow
+$5.00 | Banana | Orange
+$2.50 | Grape | Red
+"
+56,"At the local farmers market, four different fruits are displayed with their corresponding price tags and colored backgrounds. Each fruit has a unique price and color combination.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The banana is priced at $2.50 and is displayed on a red background. 2. The grape costs $4.25 and is shown on a yellow background. 3. The fruit priced at $5.00 is either orange or purple in color. 4. The orange fruit is priced at $3.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Apple | Purple
+$3.75 | Orange | Orange
+$4.25 | Grape | Yellow
+$2.50 | Banana | Red
+"
+57,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a different color associated with it. Using the clues below, determine which friend bought which fruit, at what price, and what color was associated with each fruit.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The grape that costs $3.75 is red. 2. The orange that costs $5.00 is purple. 3. The fruit that costs $4.25 is either an apple or an orange. 4. The fruit that costs $2.50 is an orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Purple
+$3.75 | Grape | Red
+$2.50 | Banana | Orange
+$4.25 | Apple | Yellow
+"
+58,"At the local farmers market, four different fruits are displayed with their corresponding price tags and colorful backgrounds. Each fruit has a unique price point and is placed on a background of a specific color. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Mango']
+
+
+Clues:
+1. The mango is priced at $2.50 and is displayed on a red background. 2. The kiwi is priced at $3.75 and is displayed on a yellow background. 3. The fruit priced at $5.00 is either green or an apple. 4. The fruit priced at $4.25 is displayed on a green background.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Apple
+$4.25 | Green | Banana
+$3.75 | Yellow | Kiwi
+$2.50 | Red | Mango
+"
+59,"At the farmers market, four different fruits are sold at different prices. Each fruit has a distinct color. Using the given clues, determine the price, fruit, and color combination for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The yellow banana costs $5.00. 2. The purple grape costs $3.75. 3. The red fruit costs $2.50, and it's either the apple or another red fruit. 4. The apple costs $4.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Orange | Red
+$5.00 | Banana | Yellow
+$4.25 | Apple | Orange
+$3.75 | Grape | Purple
+"
+60,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a distinct color associated with it. Using the clues below, determine which fruit each friend bought, its price, and its color.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The purple fruit is not the apple. 2. The banana is not the red fruit. 3. The grape is either $2.50 or red. 4. The $3.75 fruit is purple. 5. The $4.25 fruit is yellow.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Apple | Red
+$3.75 | Banana | Purple
+$2.50 | Grape | Orange
+$4.25 | Orange | Yellow
+"
+61,"At the local farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the clues below, determine the price, fruit, and color combinations.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The orange fruit that costs $5.00 is orange in color. 2. The banana that costs $4.25 is yellow in color. 3. The apple that costs $2.50 is purple in color.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Orange
+$3.75 | Grape | Red
+$4.25 | Banana | Yellow
+$2.50 | Apple | Purple
+"
+62,"At the local farmers market, four different fruits are displayed with their corresponding price tags and colorful labels. Each fruit has a unique price, color label, and type. Using the given clues, determine the price, color label, and fruit type for each item.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Mango']
+
+
+Clues:
+1. The banana has an orange label and costs $2.50. 2. The green-labeled apple costs $5.00. 3. The $3.75 item is either red-labeled or is a mango. 4. The red-labeled item costs $4.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Green | Apple
+$4.25 | Red | Kiwi
+$3.75 | Yellow | Mango
+$2.50 | Orange | Banana
+"
+63,"At the local farmers market, four different fruits are displayed with different price tags and colors. Each fruit has a unique combination of price and color. Can you determine which fruit corresponds to which price and color based on the given clues?
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+The kiwi is green and costs $2.50
+The fruit that costs $5.00 is either yellow or an apple
+The fruit that costs $3.75 is either yellow or an orange
+The fruit that costs $4.25 is yellow
+The yellow fruit costs $4.25
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Orange | Orange
+$4.25 | Yellow | Banana
+$5.00 | Red | Apple
+$2.50 | Green | Kiwi
+"
+64,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a different color, and no two people bought the same combination of fruit, price, and color. Can you determine which person bought which fruit at what price and what color it was?
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The banana and the orange fruit cost $4.75. 2. The apple and the yellow fruit cost $6.25. 3. The $8.00 item was either the grape or the red fruit. 4. The $2.50 item was the grape.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$6.25 | Apple | Yellow
+$4.75 | Banana | Orange
+$8.00 | Orange | Red
+$2.50 | Grape | Purple
+"
+65,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the given clues, determine the price, color, and fruit combinations.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$1.50', '$2.75', '$3.25', '$4.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Orange']
+
+
+Clues:
+1. The lemon is yellow and costs $1.50. 2. The orange fruit costs $4.00 and is orange in color. 3. The $2.75 item is either green or an apple. 4. The apple costs $3.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$1.50 | Yellow | Lemon
+$4.00 | Orange | Orange
+$2.75 | Green | Banana
+$3.25 | Red | Apple
+"
+66,"At the local farmers market, four different fruits are displayed with varying prices and colors. Each fruit has a unique combination of price and color attributes.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Mango']
+
+
+Clues:
+1. The banana, which is green, costs $2.50. 2. The fruit priced at $5.00 is either orange or an apple. 3. The fruit priced at $3.75 is either yellow or a kiwi. 4. The orange fruit costs $4.25. 5. The kiwi is orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Green | Banana
+$3.75 | Yellow | Mango
+$4.25 | Orange | Kiwi
+$5.00 | Red | Apple
+"
+67,"At the farmers market, four different fruits are sold at different prices. Each fruit has a different color and price tag. Using the clues below, determine the price, color, and fruit combinations.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Orange', 'Pear']
+
+
+Clues:
+1. The pear is red and costs $3.75. 2. The apple is orange and costs $4.25. 3. The banana is green and costs $5.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Orange | Apple
+$2.50 | Yellow | Orange
+$5.00 | Green | Banana
+$3.75 | Red | Pear
+"
+68,"At the farmers market, four different fruits were displayed with their prices and colorful signs. Each fruit had a unique price point and color associated with it.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The fruit priced at $2.50 is orange in color and is an orange. 2. The fruit priced at $5.00 is either yellow in color or a banana. 3. The fruit priced at $3.75 is either red in color or an apple. 4. The fruit priced at $4.25 is yellow in color. 5. The yellow fruit is an apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Green | Banana
+$2.50 | Orange | Orange
+$4.25 | Yellow | Apple
+$3.75 | Red | Kiwi
+"
+69,"Maria visited four different stores to buy her favorite fruits. Each store had a different fruit at a different price. She went to FreshMart, GroceryPlus, FarmersMarket, and QuickStop, looking for Apples, Bananas, Oranges, and Grapes. The prices were $2.50, $3.75, $4.25, and $5.00 respectively. Using the clues she gathered, can you determine which fruit was at which store and what price?
+Categories:
+['Price', 'Fruit', 'Store']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Store: ['FreshMart', 'GroceryPlus', 'FarmersMarket', 'QuickStop']
+
+
+Clues:
+The fruit at QuickStop is related to Apple
+Grape is related to the fruit at FarmersMarket
+Banana is either $4.25 or at FarmersMarket
+$5.00 and QuickStop are related
+$2.50 and GroceryPlus are related
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Apple | FarmersMarket
+$5.00 | Grape | QuickStop
+$4.25 | Banana | FreshMart
+$2.50 | Orange | GroceryPlus
+"
+70,"At the farmers market, four different fruits are sold at different prices. Each fruit has a distinct color and price point. Using the given clues, determine the price, fruit, and color combinations.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red apple costs $2.50. 2. The orange fruit that is orange in color costs $5.00. 3. The purple grape costs $4.25. 4. The banana is yellow in color. 5. The most expensive item is not red. 6. The cheapest item is not purple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Grape | Purple
+$2.50 | Apple | Red
+$3.75 | Banana | Yellow
+$5.00 | Orange | Orange
+"
+71,"At the local farmer's market, four different fruits are displayed with price tags and colorful signs. Each fruit has a different price and color associated with it. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $3.75 fruit is either the Apple or the Orange fruit, and its color is Orange. 2. The $5.00 fruit is either the Grape or the Red fruit, and its color is Red. 3. The $2.50 fruit is either the Banana or the Purple fruit. 4. The $4.25 fruit is the Banana.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Orange | Purple
+$5.00 | Grape | Red
+$3.75 | Apple | Orange
+$4.25 | Banana | Yellow
+"
+72,"At the local farmer's market, four different fruits were displayed with their corresponding price tags and natural colors. Each fruit had a unique combination of price and color. Can you determine which fruit corresponds to which price and color?
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The orange fruit that costs $2.50 is naturally orange colored.
+2. The red apple costs $8.00.
+3. The purple grape costs $6.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$8.00 | Apple | Red
+$6.25 | Grape | Purple
+$4.75 | Banana | Yellow
+$2.50 | Orange | Orange
+"
+73,"At the local farmer's market, four different fruits are sold at different prices. Each fruit has its own distinct color. Using the given clues, determine the price, fruit, and color combination for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $5.00 fruit is either the Banana or the Purple fruit, but not both. 2. The $4.25 fruit is either the Grape or the Orange fruit, but not both. 3. The $2.50 fruit is either the Orange fruit or the Yellow fruit, but not both.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Orange | Yellow
+$3.75 | Apple | Red
+$5.00 | Banana | Purple
+$4.25 | Grape | Orange
+"
+74,"At the local farmer's market, four vendors are selling different fruits at different prices. Each fruit has a distinct color and price point. Using the clues below, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$1.50', '$2.75', '$3.25', '$4.00']
+Color: ['Red', 'Green', 'Yellow', 'Purple']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Grape']
+
+
+Clues:
+1. The lemon is not purple. 2. The yellow fruit is not the banana. 3. The red fruit is either $3.25 or it is the banana. 4. The $4.00 fruit is the lemon. 5. The $2.75 fruit is the grape.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$1.50 | Purple | Banana
+$4.00 | Yellow | Lemon
+$3.25 | Red | Apple
+$2.75 | Green | Grape
+"
+75,"At the farmers market, four different fruits are displayed in separate stalls. Each fruit has a different price tag and comes from a different colored stall. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The kiwi fruit at the yellow stall costs $5.00. 2. The red stall sells bananas for $2.50. 3. The green stall displays oranges priced at $3.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Orange | Apple
+$5.00 | Yellow | Kiwi
+$3.75 | Green | Orange
+$2.50 | Red | Banana
+"
+76,"At the farmers market, four friends each bought a different fruit at different prices. Each fruit had a different color, and they were surprised to discover some interesting connections between the fruits, their colors, and what they paid.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit that costs $4.75, the orange fruit, and the purple fruit are all related (same fruit or connected in some way). 2. The fruit that costs $6.25 is either the banana or the red fruit. 3. The fruit that costs $8.00 is either the grape or the orange fruit. 4. The grape and the red fruit are related. 5. The fruit that costs $2.50 and the grape are related.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.75 | Orange | Purple
+$6.25 | Banana | Yellow
+$8.00 | Apple | Orange
+$2.50 | Grape | Red
+"
+77,"At the local farmer's market, four different fruits are displayed with their corresponding price tags and color labels. Each fruit has a unique combination of price and color associated with it.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The grape is priced at $4.25 and is orange in color.
+2. The banana is priced at $3.75 and is purple in color.
+3. The apple is priced at $5.00 and is yellow in color.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Orange | Red
+$4.25 | Grape | Orange
+$5.00 | Apple | Yellow
+$3.75 | Banana | Purple
+"
+78,"At the local farmer's market, four different fruits are displayed with their corresponding price tags and colorful labels. Each fruit has a unique price, fruit type, and color association. Using the given clues, determine the correct combination of price, fruit, and color for each item.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The Orange fruit is related to Banana in some way. 2. The Grape fruit is related to the Purple color. 3. The Apple is either $2.50 or Purple. 4. The $8.00 price tag is related to Orange. 5. The $6.25 price tag is related to Yellow.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.75 | Banana | Purple
+$8.00 | Grape | Orange
+$2.50 | Apple | Red
+$6.25 | Orange | Yellow
+"
+79,"At the local farmer's market, four vendors are selling different fruits at different prices. Each fruit has a distinct color and price point. Using the clues below, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+The Orange fruit is priced differently than the Apple.
+The Grape is the same color as the Yellow fruit.
+The Banana is either the $5.00 fruit or the Yellow fruit, but not both.
+The $3.75 fruit and the Orange fruit are the same item.
+The $4.25 fruit and the Red fruit are the same item.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Apple | Yellow
+$3.75 | Grape | Orange
+$5.00 | Banana | Purple
+$4.25 | Orange | Red
+"
+80,"At the local farmers market, four different fruits were on display with different price tags. Each fruit had a different color associated with it. Using the given clues, determine the price, fruit, and color combinations.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $4.25 is related to Grape and Red. 2. The fruit priced at $5.00 is related to Apple and Orange. 3. The fruit priced at $3.75 is related to Orange and Purple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Banana | Yellow
+$5.00 | Apple | Orange
+$4.25 | Grape | Red
+$3.75 | Orange | Purple
+"
+81,"At the local farmers market, four different fruits are displayed in a grid arrangement. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+The color of the Banana is related to Red in some way
+Orange as a category is related to the Color of Kiwi
+Green is either $3.75 or belongs to Kiwi
+$2.50 and Banana are related
+$5.00 and Orange are related
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Red | Kiwi
+$2.50 | Orange | Banana
+$3.75 | Green | Apple
+$5.00 | Yellow | Orange
+"
+82,"At the local farmers market, four different fruits are displayed with varying prices and natural colors. Each fruit has a unique combination of price and color. Using the given clues, determine the price and color of each fruit.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $5.00 is the same as the fruit that is Orange in color, and this fruit is the Orange.
+2. The fruit priced at $3.75 is the same as the fruit that is Purple in color, and this fruit is the Apple.
+3. The fruit priced at $4.25 is either the Banana or the fruit that is Yellow in color.
+4. The fruit priced at $2.50 is the same as the Banana.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Banana | Red
+$3.75 | Apple | Purple
+$4.25 | Grape | Yellow
+$5.00 | Orange | Orange
+"
+83,"At the local farmer's market, four friends each bought a different fruit at different prices. Each fruit had a different color, and no two friends paid the same amount or bought the same colored fruit.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+The grape costs $2.50 and is orange in color. The apple costs $4.25 and is purple in color. The $5.00 fruit is either a banana or a red fruit. The red fruit costs $3.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Orange | Red
+$4.25 | Apple | Purple
+$5.00 | Banana | Yellow
+$2.50 | Grape | Orange
+"
+84,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Banana', 'Lemon', 'Orange']
+
+
+Clues:
+The lemon is not green.
+The red fruit is not the banana.
+The orange fruit is either priced at $3.75 or it is the banana.
+The fruit priced at $4.25 is the lemon.
+The fruit priced at $2.50 is the orange.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Green | Banana
+$4.25 | Red | Lemon
+$3.75 | Orange | Apple
+$2.50 | Yellow | Orange
+"
+85,"At the local farmer's market, four different fruits are displayed in separate stalls. Each fruit has a distinct color and price tag. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Mango']
+
+
+Clues:
+1. The kiwi fruit, which is orange in color, costs $3.75. 2. The yellow apple costs $2.50. 3. The green banana costs $4.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Orange | Kiwi
+$5.00 | Red | Mango
+$4.25 | Green | Banana
+$2.50 | Yellow | Apple
+"
+86,"At the local farmers market, four different fruits are sold at different prices. Each fruit has a different color and price point. Using the given clues, determine the price, fruit, and color combinations.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red apple costs $3.75. 2. The yellow grape costs $4.25. 3. The purple orange costs $5.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Purple
+$3.75 | Apple | Red
+$2.50 | Banana | Orange
+$4.25 | Grape | Yellow
+"
+87,"At the local farmer's market, four different fruits are displayed in separate colored baskets. Each fruit has a different price tag. Using the given clues, determine which fruit belongs to which color basket and how much each costs.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+The Orange fruit is in the same colored basket as the Apple.
+The Orange colored basket contains the same type of fruit as the Purple basket contains.
+The Grape is either priced at $2.50 or is in the Purple basket.
+The fruit priced at $3.75 is in the Orange colored basket.
+$5.00 is the price of the fruit in the Yellow basket.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Apple | Purple
+$3.75 | Orange | Orange
+$2.50 | Grape | Red
+$5.00 | Banana | Yellow
+"
+88,"At the local farmers market, four vendors are selling different fruits at different prices. Each fruit has a distinct color and price point. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red fruit is not a banana. 2. The orange fruit is an orange. 3. The apple is either $5.00 or orange colored. 4. The $4.25 fruit is red. 5. The purple fruit costs $3.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$2.50 | Banana | Orange
+$4.25 | Orange | Red
+$5.00 | Apple | Yellow
+$3.75 | Grape | Purple
+"
+89,"At the local farmers market, four different fruits were on display with different price tags and natural colors. Each fruit had a unique combination of price and color. Can you determine which fruit corresponds to which price and color?
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $2.50 is either the Orange fruit or the Purple colored fruit. 2. The fruit priced at $8.00 is either the Grape or the Red colored fruit. 3. The fruit priced at $6.25 is either the Apple or the Yellow colored fruit. 4. The fruit priced at $4.75 is the Apple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.75 | Apple | Orange
+$2.50 | Orange | Purple
+$8.00 | Grape | Red
+$6.25 | Banana | Yellow
+"
+90,"At the local farmers market, four vendors are selling different fruits at different prices. Each fruit has a distinct color and price point. Using the given clues, determine which fruit corresponds to which color and price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red fruit is not the orange. 2. The banana is not the purple fruit. 3. The grape is either $5.00 or purple. 4. The $2.50 fruit is red. 5. The $4.25 fruit is yellow.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Orange | Purple
+$2.50 | Banana | Red
+$5.00 | Grape | Orange
+$4.25 | Apple | Yellow
+"
+91,"At the local farmers market, four different fruits are displayed in four different colored baskets, each with a different price tag. The fruits available are Apple, Banana, Orange, and Grape. The baskets come in Red, Yellow, Orange, and Purple colors. Each fruit has a unique price: $2.50, $3.75, $4.25, or $5.00. Using the clues provided, determine which fruit is in which colored basket and at what price.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The Red basket contains a fruit that costs $3.75. 2. The Yellow basket contains a Banana. 3. The Orange basket contains a fruit that is not a Banana. 4. The Purple basket contains a Grape. 5. The Grape costs either $4.25 or is in the Purple basket.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Purple
+$3.75 | Banana | Red
+$4.25 | Grape | Orange
+$2.50 | Apple | Yellow
+"
+92,"At the local farmer's market, four different fruits are displayed with their corresponding price tags and colorful backgrounds. Each fruit has a unique price, color, and name combination. Using the given clues, determine which fruit corresponds to which price and color.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+The kiwi fruit is yellow and costs $5.00.
+$4.25 is either the green fruit or the banana.
+$2.50 is either the green fruit or the orange fruit.
+$3.75 is related to the green fruit.
+$3.75 and the green fruit are related.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Orange | Banana
+$3.75 | Green | Apple
+$2.50 | Red | Orange
+$5.00 | Yellow | Kiwi
+"
+93,"At the local farmer's market, four different fruits were displayed with their corresponding price tags and color labels. Each fruit had a unique combination of price, fruit type, and color association.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The grape is purple and costs $2.50. 2. The banana is red and costs $5.00. 3. The orange fruit is yellow and costs $4.25.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Orange | Yellow
+$3.75 | Apple | Orange
+$2.50 | Grape | Purple
+$5.00 | Banana | Red
+"
+94,"At the local farmers market, four different fruits were on display with different price tags and colorful signs. Each fruit had a unique combination of price, fruit type, and color associated with it.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The red apple costs $2.50. 2. The purple banana costs $8.00. 3. The orange fruit costs $6.25. 4. The yellow fruit costs $4.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$6.25 | Orange | Orange
+$2.50 | Apple | Red
+$4.75 | Grape | Yellow
+$8.00 | Banana | Purple
+"
+95,"At the local farmers market, four different fruits are displayed with varying prices and colors. Each fruit has a unique combination of price and color attributes.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The item priced at $5.00 is green and is the orange fruit. 2. The $2.50 item is either red in color or is the banana. 3. The $4.25 item is either orange in color or is the kiwi fruit. 4. The orange fruit and banana are related in some way. 5. The item priced at $3.75 is related to the orange fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Yellow | Kiwi
+$2.50 | Red | Apple
+$5.00 | Green | Orange
+$3.75 | Orange | Banana
+"
+96,"At the local farmer's market, four different fruits are displayed in four different colored baskets. Each fruit has a different price tag. Using the given clues, determine which fruit costs what price and which color basket each fruit is in.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The $5.00 fruit is in the Orange basket, and the Apple is also in the Orange basket. 2. The $2.50 fruit is in the Red basket, and the Banana is also in the Red basket. 3. The $4.25 fruit is in the Yellow basket, and the Orange is also in the Yellow basket.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Apple | Orange
+$4.25 | Orange | Yellow
+$2.50 | Banana | Red
+$3.75 | Grape | Purple
+"
+97,"At the local farmers market, four friends each bought a different fruit at different prices. Each fruit had a distinct color associated with it. Using the given clues, determine which friend bought which fruit, at what price, and what color each fruit was.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$4.75', '$6.25', '$8.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $2.50 is related to Orange and Yellow.
+2. The fruit priced at $4.75 is either Grape or Purple.
+3. The fruit priced at $8.00 is either Apple or Orange.
+4. The fruit priced at $6.25 is related to Grape.
+5. Grape and Orange are related.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$8.00 | Apple | Red
+$2.50 | Orange | Yellow
+$6.25 | Grape | Orange
+$4.75 | Banana | Purple
+"
+98,"At the local farmer's market, four different fruits are displayed with price tags and colorful backgrounds. Each fruit has a unique price and color combination.
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The banana is yellow and costs $4.25. 2. The grape is red and costs $5.00. 3. The fruit that costs $3.75 is either the apple or the purple fruit. 4. The fruit that costs $2.50 is purple.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$4.25 | Banana | Yellow
+$3.75 | Apple | Orange
+$5.00 | Grape | Red
+$2.50 | Orange | Purple
+"
+99,"At the local farmers market, four different fruits are displayed with their corresponding price tags and colorful backgrounds. Each fruit has a unique combination of price, color, and type. Can you determine which fruit corresponds to which price and color?
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Mango']
+
+
+Clues:
+1. The apple is yellow and costs $2.50. 2. The red fruit is a mango and costs $4.25. 3. The orange fruit is a banana and costs $5.00.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Orange | Banana
+$3.75 | Green | Kiwi
+$2.50 | Yellow | Apple
+$4.25 | Red | Mango
+"

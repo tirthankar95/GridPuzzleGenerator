@@ -1,0 +1,171 @@
+question,answer
+"At the farmers market, four friends each bought a different fruit at different prices. Each fruit had a different color wrapper. Can you determine which fruit each friend bought, its price, and wrapper color?
+Categories:
+['Price', 'Fruit', 'Color']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Fruit: ['Apple', 'Banana', 'Orange', 'Grape']
+Color: ['Red', 'Yellow', 'Orange', 'Purple']
+
+
+Clues:
+1. The fruit priced at $5.00 comes with a Purple wrapper. 
+2. The Banana costs $4.25 and comes with a Yellow wrapper. 
+3. The fruit priced at $2.50 is either the Grape or has the Orange wrapper. 
+4. The fruit priced at $3.75 is the Orange fruit.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$5.00 | Apple | Purple
+$4.25 | Banana | Yellow
+$2.50 | Grape | Red
+$3.75 | Orange | Orange
+"
+"At the local farmers market, four different fruits are displayed with varying prices and colors. Using the given clues, determine the price, color, and type of each fruit.
+Categories:
+['Price', 'Color', 'Fruit']
+
+Price: ['$2.50', '$3.75', '$4.25', '$5.00']
+Color: ['Red', 'Green', 'Yellow', 'Orange']
+Fruit: ['Apple', 'Kiwi', 'Banana', 'Orange']
+
+
+Clues:
+1. The banana is green and costs $2.50. 
+2. The apple is orange and costs $4.25. 3
+. The orange fruit is yellow and costs $3.75.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Create a table like this
+
+Final Answer:
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$3.75 | Yellow | Orange
+$2.50 | Green | Banana
+$5.00 | Red | Kiwi
+$4.25 | Orange | Apple
+"
+"Four children - Alice, Bob, Charlie, and Diana - each have a different pet and receive different weekly allowances. The pets are a dog, cat, bird, and fish. The weekly allowances are $5, $10, $15, and $20. Based on the clues, can you determine which child has which pet and receives which allowance?
+Categories:
+['Person', 'Pet', 'WeeklyAllowance']
+
+Person: ['Alice', 'Bob', 'Charlie', 'Diana']
+Pet: ['Dog', 'Cat', 'Bird', 'Fish']
+WeeklyAllowance: ['$5', '$10', '$15', '$20']
+
+Clues:
+1. Bob has the fish and receives $20 allowance. 
+2. Diana has the dog and receives $5 allowance. 
+3. Alice has the cat and receives $15 allowance.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","Bob | Fish | $20
+Charlie | Bird | $10
+Alice | Cat | $15
+Diana | Dog | $5
+"
+"Four friends - Alice, Bob, Charlie, and Diana - each have a different pet and are different ages. Can you determine who has which pet and how old each person is?
+Categories:
+['Person', 'Pet', 'Age']
+
+Person: ['Alice', 'Bob', 'Charlie', 'Diana']
+Pet: ['Dog', 'Cat', 'Bird', 'Fish']
+Age: ['5 years', '10 years', '15 years', '20 years']
+
+Clues:
+1. Alice owns a dog and is 10 years old. 
+2. Bob either owns a fish or is 20 years old. 
+3. Charlie either owns a bird or is 15 years old. 
+4. The person who owns a bird is 20 years old. 
+5. Diana owns a bird.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","Alice | Dog | 10 years
+Charlie | Cat | 15 years
+Bob | Fish | 5 years
+Diana | Bird | 20 years
+"
+"Four friends - Alice, Bob, Carol, and Dave - each have a different pet and are different ages. Can you determine who owns which pet and how old each person is?
+Categories:
+['Person', 'Pet', 'Age']
+
+Person: ['Alice', 'Bob', 'Carol', 'Dave']
+Pet: ['Dog', 'Cat', 'Bird', 'Fish']
+Age: ['5 years', '10 years', '15 years', '20 years']
+
+Clues:
+1. The person who is 5 years old has a dog. 
+2. The person who owns a cat is 15 years old. 
+3. The fish is owned by either Bob or the person who is 15 years old. 
+4. Dave is 5 years old. 
+5. Carol is 20 years old.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","Alice | Cat | 15 years
+Dave | Dog | 5 years
+Bob | Fish | 10 years
+Carol | Bird | 20 years
+"
+"Mandy is compiling a report on some of the most recent animals to be placed on the endangered species list. Help her determine the current estimated population number for each species, as well as the country in which it lives and the year in which it was officially recognized as endangered.
+Categories:
+['Years', 'Species', 'Population']
+
+Years: ['2006', '2007', '2008', '2009']
+Species: ['dobra dingo', 'eldar elk', 'nibner newt, 'perens pig']
+Population: ['315', '350', '385', '455']
+
+Clues:
+1. The dobra dingo was listed 2 years after the species with a population size of 315.
+2. The species with a population size of 350 was listed 2 years before the perens pig.
+3. The four species are the perens pig, the animal added to the list in 2007, the species with a population size of 455 and the animal with a population size of 350.
+4. The nibner newt was recognized as endangered in 2006.
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","2006 | nibner newt | 350
+2007 | eldar elk | 315
+2008 | perens pig | 385
+2009 | dobra dingo | 455"
