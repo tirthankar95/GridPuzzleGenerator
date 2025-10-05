@@ -148,7 +148,7 @@ Categories:
 ['Years', 'Species', 'Population']
 
 Years: ['2006', '2007', '2008', '2009']
-Species: ['dobra dingo', 'eldar elk', 'nibner newt, 'perens pig']
+Species: ['dobra dingo', 'eldar elk', 'nibner newt', 'perens pig']
 Population: ['315', '350', '385', '455']
 
 Clues:
@@ -169,3 +169,144 @@ c1_4 | c2_4 | c3_4","2006 | nibner newt | 350
 2007 | eldar elk | 315
 2008 | perens pig | 385
 2009 | dobra dingo | 455"
+"Match each auctioned spider specimen to its owner and country of origin, and determine the final price paid for each.
+Categories:
+['Price', 'Person', 'Spider']
+
+Price: ['$75', '$45', '$90', '$60']
+Person: ['Lonnie', 'Anthony', 'Jan', 'Zachary']
+Spider: ['archaenido', 'whip spider', 'cart spider', 'wolf spider']
+
+Clues:
+1. The cart spider cost 15 dollars more than the whip spider.
+2. Anthony's purchase cost 15 dollars more than Lonnie's purchase.
+3. The wolf spider cost more than Zachary's purchase.
+4. Zachary's purchase cost more than Jan's purchase.
+5. The whip spider cost 15 dollars less than Lonnie's purchase.
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$45 | Jan | archaenido
+$60 | Zachary | whip spider
+$75 | Lonnie | cart spider
+$90 | Anthony | wolf spider"
+"Four friends - Alice, Bob, Carol, and David - each bought a different pet at the local animal shelter. The pets available were a Dog, Cat, Bird, and Fish, each priced at $150, $200, $250, and $300 respectively. Each person bought exactly one pet at a different price point.
+Categories:
+['Price', 'Person', 'Pet']
+
+Price: ['$150', '$200', '$250', '$300']
+Person: ['Alice', 'Bob', 'Carol', 'David']
+Pet: ['Dog', 'Cat', 'Bird', 'Fish']
+
+Clues:
+1. The person who bought the $200 pet, Bob, and the person who bought the Cat are all the same person.
+2. The $300 pet was bought by either Alice or the person who bought the Bird.
+3. The $250 pet was bought by either David or the person who bought the Fish.
+4. The person who bought the $150 pet and Alice are the same person.
+5. Alice and the person who bought the Fish are the same person.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$250 | David | Dog
+$300 | Carol | Bird
+$150 | Alice | Fish
+$200 | Bob | Cat
+"
+"Four friends - Alice, Bob, Carol, and David - each bought a different pet at the local animal store. The pets available were a Cat, Dog, Bird, and Fish, each priced at $150, $200, $250, and $300 respectively. Each person bought exactly one pet at its listed price.
+Categories:
+['Price', 'Person', 'Pet']
+
+Price: ['$150', '$200', '$250', '$300']
+Person: ['Alice', 'Bob', 'Carol', 'David']
+Pet: ['Cat', 'Dog', 'Bird', 'Fish']
+
+Clues:
+1. The person who bought the $300 pet is Carol, and she bought the Bird.
+2. David bought the Cat for $150.
+3. Either Alice bought the $250 pet, or the Dog cost $250 (or both).
+4. Alice bought the $200 pet.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$250 | Bob | Dog
+$150 | David | Cat
+$300 | Carol | Bird
+$200 | Alice | Fish
+"
+"Four friends - Alice, Bob, Charlie, and Diana - each bought a new car from different brands: Toyota, Honda, Ford, and BMW. Each car had a different price tag of $25,000, $32,000, $38,000, or $45,000. Based on their preferences and budget constraints, each person ended up with a unique combination of car brand and price.
+Categories:
+['Price', 'Person', 'Car Brand']
+
+Price: ['$25000', '$32000', '$38000', '$45000']
+Person: ['Alice', 'Bob', 'Charlie', 'Diana']
+Car Brand: ['Toyota', 'Honda', 'Ford', 'BMW']
+
+Clues:
+1. The person who bought the BMW for $38,000 is Charlie. 
+2. The person who paid $45,000 either is Alice or bought a Honda. 
+3. The person who paid $25,000 either is Bob or bought a Toyota. 
+4. Bob bought a Honda. 
+5. Bob paid $32,000 for his car.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","$45000 | Alice | Ford
+$32000 | Bob | Honda
+$25000 | Diana | Toyota
+$38000 | Charlie | BMW
+"
+"Astronomers have discovered several new exoplanets (planets around stars other than our own) in the past year. Match each new planet to its star, size and distance from earth in light years.
+Categories:
+['Distance', 'Exo-Planet', 'Star']
+
+Distance: ['41 light year', '43 light year', '45 light year', '47 light year']
+Exo-Planet: ['Llyrak', 'Ereph', 'Quael', 'Zhezios']
+Star: ['EX 53', 'PLC 120', 'ZQ 75', 'MKP 427']
+
+Clues:
+1. Zhezios is 4 light years closer to us than the exoplanet orbiting star ZQ 75.
+2. Llyrak and the exoplanet orbiting star MKP 427 are different planets.
+3. Llyrak is 47 light years from earth.
+4. Ereph is either the exoplanet 47 light years from earth or the exoplanet 43 light years from earth.
+5. The exoplanet orbiting star EX 53 is closer to us than the planet orbiting star MKP 427.
+
+
+While answering use the following format:
+Step-by-step solution:
+Your steps showing how you are solving the puzzle
+Final Answer:
+Create a table like this
+c1_1 | c2_1 | c3_1
+c1_2 | c2_2 | c3_2
+c1_3 | c2_3 | c3_3
+c1_4 | c2_4 | c3_4","41 light years | Zhezios | EX 53
+43 light years | Ereph | MKP 427
+45 light years | Quael | ZQ 75
+47 light years | Llyrak | PLC 120"

@@ -10,9 +10,9 @@ Categories:
 {}: {}
 
 Clues:
-{}, {}, {} are related 
-{}, {}, {} are related 
-{}, {}, {} are related 
+Create a row in grid puzzle such that {}, {}, {} are in one row(directly related) 
+Create a row in grid puzzle such that {}, {}, {} are in one row(directly related) 
+Create a row in grid puzzle such that {}, {}, {} are in one row(directly related) 
 
 Your job is to fill in the following values in the following JSON.
 {{
@@ -34,8 +34,8 @@ Categories:
 {}: {}
 
 Clues:
-{}, {}, {} are related 
-{}, {}, {} are related 
+Create a row in grid puzzle such that {}, {}, {} are in one row(directly related) 
+Create a row in grid puzzle such that {}, {}, {} are in one row(directly related) 
 {} is either {} or {}
 {} and {} are related
 
@@ -59,7 +59,7 @@ Categories:
 {}: {}
 
 Clues:
-{}, {}, {} are related 
+Create a row in grid puzzle such that {}, {}, {} are in one row(directly related) 
 {} is either {} or {}
 {} is either {} or {}
 {} and {} are related
